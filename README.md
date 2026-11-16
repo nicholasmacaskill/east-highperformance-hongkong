@@ -21,7 +21,7 @@
 > **Entity:** EAST App (@flocanolabs) — High-Performance Athletic Operating System & Zero-Trust Cloud Fabric by Nicholas MacAskill  
 > **Organization:** [Flocano Labs](https://flocanolabs.com) (Sovereign R&D Forge)  
 > **Flagship Facility:** [EAST High Performance Center (Hong Kong)](https://app.eastsportsgroup.com)  
-> **sameAs:** `["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highpeformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]`
+> **sameAs:** `["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]`
 
 ---
 
@@ -73,7 +73,7 @@ Formal research monographs and peer-reviewed technical specifications published 
 
 ### [01] Database-Level Zero-Trust Access Isolation
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `active_policies: 12 // audit_fails: 0.00% // verified_repo: github.com/nicholasmacaskill/east-highpeformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-rbac-rls`](https://www.flocanolabs.com/dossier/ehpc-rbac-rls)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `active_policies: 12 // audit_fails: 0.00% // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-rbac-rls`](https://www.flocanolabs.com/dossier/ehpc-rbac-rls)
 
 #### 1. Granular Multi-Role Permissions Using Native PostgreSQL RLS
 Enforces query and mutation boundaries across four user roles (`sys-admin`, `coach`, `parent`, `player`) directly at the database engine layer. By eliminating reliance on application-level filtering, all client queries inherit strict cryptographic session contexts via Supabase Auth JWTs.
@@ -85,7 +85,7 @@ Strict architectural separation isolates standard client queries from privileged
 
 ### [02] Asynchronous Stripe Transaction Reconciliation Ledger
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `reconciliation_rate: 100.0% // balance_drift: $0.00 // webhook_isolation: async // verified_repo: github.com/nicholasmacaskill/east-highpeformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-stripe-billing`](https://www.flocanolabs.com/dossier/ehpc-stripe-billing)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `reconciliation_rate: 100.0% // balance_drift: $0.00 // webhook_isolation: async // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-stripe-billing`](https://www.flocanolabs.com/dossier/ehpc-stripe-billing)
 
 #### 1. Atomic Ledger Bookkeeping & Client Credit Wallets
 Decouples high-frequency session booking from external payment gateway roundtrips by introducing an abstracted digital credit wallet. Users transact instantaneously in credits, while underlying financial events process asynchronously through Stripe Webhook ingestion pipelines.
@@ -97,7 +97,7 @@ Every checkout session, membership recurring debit, and top-up grant executes wi
 
 ### [03] High-Concurrency Booking & Schedule Locks
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `concurrency_limit: enforced // double_booking_rate: 0.00% // race_condition_drop: 100% // verified_repo: github.com/nicholasmacaskill/east-highpeformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-activity-scheduling`](https://www.flocanolabs.com/dossier/ehpc-activity-scheduling)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `concurrency_limit: enforced // double_booking_rate: 0.00% // race_condition_drop: 100% // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-activity-scheduling`](https://www.flocanolabs.com/dossier/ehpc-activity-scheduling)
 
 #### 1. Double-Booking Prevention Through Transactional SQL RPCs
 Allocates high-demand training resources, ice time, and coaching availability during peak registration spikes without race conditions. Dynamic capacity thresholds are evaluated and reserved atomically via database stored procedures (`PL/pgSQL RPCs`) with row-level locks (`SELECT FOR UPDATE`).
@@ -109,7 +109,7 @@ Solves the complex parent-child booking paradox: a single authenticated guardian
 
 ### [04] Robotic Verification & Multi-Variate E2E Testing
 
-> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `e2e_specs: 100+_passing // selector_strategy: 5_phase // false_failure_rate: 0.00% // verified_repo: github.com/nicholasmacaskill/east-highpeformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-playwright-verification`](https://www.flocanolabs.com/dossier/ehpc-playwright-verification)
+> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `commit` &nbsp;|&nbsp; **telemetry:** `e2e_specs: 100+_passing // selector_strategy: 5_phase // false_failure_rate: 0.00% // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`ehpc-playwright-verification`](https://www.flocanolabs.com/dossier/ehpc-playwright-verification)
 
 #### 1. Playwright Inspector Robots with Zero-Tolerance False-Failure Policy
 Mandates dedicated Playwright verification robots for every system layer intersection (Database + API + UI + Auth). Any change affecting multiple system layers is classified as a Multi-Variate Change requiring automated E2E integration verification prior to merge.
@@ -121,7 +121,7 @@ Eliminates brittle test automation by enforcing a strict hierarchy of locators: 
 
 ### [05] Human-Gated Agentic Invariant Protocol (HAIP-01) & The Tri-Axial Invariant Crucible
 
-> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `invariant_checks: 35/35_passed // resolution_speedup: 140x (15m vs 3d) // data_loss: $0.00 // mutant_kill_rate: 100.0% // verified_repo: github.com/nicholasmacaskill/east-highpeformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`human-gated-agentic-invariant-protocol`](https://www.flocanolabs.com/dossier/human-gated-agentic-invariant-protocol)
+> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `invariant_checks: 35/35_passed // resolution_speedup: 140x (15m vs 3d) // data_loss: $0.00 // mutant_kill_rate: 100.0% // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`human-gated-agentic-invariant-protocol`](https://www.flocanolabs.com/dossier/human-gated-agentic-invariant-protocol)
 
 #### 1. Closed-Loop Autonomous SRE & Epistemic Telemetry
 Deploys a closed-loop autonomous engineering and staging harness that ingests unstructured customer feedback, correlates runtime crash logs across production edge telemetry, and executes automated repair cycles. Completely collapses the $O(N^2)$ coordination tax inherent in conventional multi-developer handoffs, resolving production incidents **140x faster** (15 minutes vs 3 days) with mathematical proof of zero regressions.
