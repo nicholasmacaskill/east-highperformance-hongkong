@@ -7,7 +7,7 @@
 [![Architecture](https://img.shields.io/badge/Architecture-Zero--Trust%20Multi--Tenant-000000?style=for-the-badge&logo=auth0&logoColor=white)](https://app.eastsportsgroup.com)
 [![Invariant Crucible](https://img.shields.io/badge/Invariant%20Crucible-Tri--Axial%20%2B%20StepGate%200--8-00F5FF?style=for-the-badge&logo=target&logoColor=white)](https://www.flocanolabs.com/dossier/human-gated-agentic-invariant-protocol)
 [![Security Standard](https://img.shields.io/badge/Security-2FA%20%7C%20PCI--DSS%20L1%20%7C%20COPPA%20%7C%20PIPEDA%20%7C%20GDPR-0070F3?style=for-the-badge&logo=shield&logoColor=white)](https://app.eastsportsgroup.com)
-[![Engineering Dossiers](https://img.shields.io/badge/Dossiers-5%20Verified%20Shards-00F5FF?style=for-the-badge&logo=googledocs&logoColor=white)](https://www.flocanolabs.com/case-studies?source=nicholasmacaskill)
+[![Engineering Dossiers](https://img.shields.io/badge/Dossiers-6%20Verified%20Shards-00F5FF?style=for-the-badge&logo=googledocs&logoColor=white)](https://www.flocanolabs.com/case-studies?source=nicholasmacaskill)
 [![Platform Scope](https://img.shields.io/badge/Flagship%20Deployment-EAST%20High%20Performance%20Center%20(Hong%20Kong)-black?style=for-the-badge&logo=globe&logoColor=white)](https://app.eastsportsgroup.com)
 
 <br />
@@ -193,6 +193,13 @@ Unites the 3-dimensional **Tri-Axial Invariant Crucible** (Security, Viewport Ph
 
 ---
 
+### [06] Closed-Loop Code Reliability Algorithm (Autopoietica)
+> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `pre_push_latency: 33ms // oos_precision: 89.2% // cegar_surgeon: 8/8_red_to_green // state_homeostasis: 2.2s // poison_pills_killed: 100% // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`autopoietica-causal-gap-verification`](https://www.flocanolabs.com/dossier/autopoietica-causal-gap-verification)
+
+Live cross-border deployment testbed for **Autopoietica** (`MONOGRAPH // M-12`), pairing a 33ms Forward-SZZ causal defect risk engine (**89.2% out-of-time top-quintile precision** across a 500-draw permutation null gate) and 2.2s 4-plane runtime homeostasis with an isolated-worktree AST + iterative LLM `CEGAR` code surgeon enforcing strict `RED -> GREEN` differential verification and a zero-trust diff firewall (**8/8 adversarial and poison-pill vectors passed**).
+
+---
+
 ## 🔒 Security, Privacy & Enterprise Compliance
 
 | Standard | Scope & Implementation |
@@ -234,12 +241,13 @@ Architected, engineered, and deployed end-to-end by **Nicholas Alexander MacAski
 Part I solved real-world high-concurrency facility scheduling, decoupled Stripe credit wallets, dynamic QR gate access, 3D athlete cards, Film Room, and Voice-to-AI longitudinal progress evaluations for EAST Hong Kong. Part II abstracted that core behind Edge brand-token injection, PostgreSQL RLS `tenant_id` walls, modular feature flags, and a `< 5s` Super-Admin academy provisioning console. Part III wrapped the entire stack in the Tri-Axial Invariant Crucible and 9-Gate `StepGate` Compiler so new multi-layer features ship at 140x speed with zero regressions.
 
 **What formal research monographs support this system?**  
-Five verified engineering dossiers published on Flocano Labs:
+Six verified engineering dossiers published on Flocano Labs:
 1. `ehpc-rbac-rls` — Database-Level Zero-Trust Access Isolation
 2. `ehpc-stripe-billing` — Asynchronous Stripe Reconciliation Ledger
 3. `ehpc-activity-scheduling` — High-Concurrency Booking & Schedule Locks
 4. `ehpc-playwright-verification` — Robotic Verification & Multi-Variate E2E Testing
 5. `human-gated-agentic-invariant-protocol` — Human-Gated Agentic Invariant Protocol (HAIP-01) & The Tri-Axial Invariant Crucible
+6. `autopoietica-causal-gap-verification` — Closed-Loop Code Reliability Algorithm (Autopoietica)
 
 ---
 
