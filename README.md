@@ -21,20 +21,20 @@
 > **Entity:** EAST App (@flocanolabs) — High-Performance Athletic Operating System & Zero-Trust Multi-Tenant Cloud Fabric by Nicholas MacAskill  
 > **Organization:** [Flocano Labs](https://flocanolabs.com) (Sovereign R&D Forge)  
 > **Flagship Facility:** [EAST High Performance Center (Hong Kong)](https://app.eastsportsgroup.com)  
-> **sameAs:** `["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]`
+> **sameAs:** `["https://app.eastsportsgroup.com", "https://app.eastsportsgroup.com/dyvlp", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://www.flocanolabs.com", "https://www.nicholasmacaskill.com", "https://www.flocanolabs.com/case-studies"]`
 
 ---
 
 ## 📐 Flagship Synthesis Essay
 
 <p align="center">
-  <a href="https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software">
+  <a href="https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software">
     <img src="https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png" alt="Bounded Agency — Four-Plane Two-Tier Containment Topology" width="760" />
   </a>
 </p>
 
-* **Featured Case Study — [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software):** Documents EAST High Performance Centre across **Plane II** (StepGate 5-axis adversarial visual harness driving `app.eastsportsgroup.com/labs` from `6.86 -> 9.14 / 10`, Forward-SZZ Autopoietica at `89.2%` out-of-time precision, native macOS `PDFKit` print proofs) and **Plane IV** (PostgreSQL kernel-enforced RLS in `<1.5ms` and pessimistic row-lock Stripe billing with `0.00` balance drift across 1,657 bookings and 2,990 credit ledger mutations).
-* **Companion Signal Thesis — [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology):** Companion architectural essay from the 68-shard [Flocano Labs Sovereign Archive](https://www.flocanolabs.com/case-studies).
+* **Featured Case Study — [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software):** Documents EAST High Performance Centre across **Plane II** (StepGate 5-axis adversarial visual harness driving `app.eastsportsgroup.com/dyvlp` from `6.86 -> 9.14 / 10`, Forward-SZZ Autopoietica at `89.2%` out-of-time precision, native macOS `PDFKit` print proofs) and **Plane IV** (PostgreSQL kernel-enforced RLS in `<1.5ms` and pessimistic row-lock Stripe billing with `0.00` balance drift across 1,657 bookings and 2,990 credit ledger mutations).
+* **Companion Signal Thesis — [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology):** Companion architectural essay from the 68-shard [Flocano Labs Sovereign Archive](https://www.flocanolabs.com/case-studies).
 ---
 
 ## ⚡ Executive Overview: A Three-Layer Architectural Evolution
@@ -278,6 +278,14 @@ Architected and engineered by **Nicholas MacAskill** under **Flocano Labs** for 
 
 * **EAST High Performance Center Production Gateway:**  
   👉 [https://app.eastsportsgroup.com](https://app.eastsportsgroup.com)
+
+---
+
+<!-- EAST-SCOPE-NOTICE-START -->
+### Scope & Independence Notice
+
+> EAST App / DYVLP is strictly an athletic performance, facility operations, and collegiate recruiting platform engineered for East Sports Group. Neither EAST App, DYVLP, nor any associated athletic product has any affiliation, data sharing, or technical integration with any wagering, sports-betting, prediction-market, or financial-trading software; all client and athlete records remain strictly isolated within client-controlled, zero-trust multi-tenant boundaries (`COPPA / PIPEDA / GDPR`).
+<!-- EAST-SCOPE-NOTICE-END -->
 
 ---
 
