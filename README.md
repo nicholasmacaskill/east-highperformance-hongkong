@@ -25,6 +25,18 @@
 
 ---
 
+## 📐 Flagship Synthesis Essay
+
+<p align="center">
+  <a href="https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software">
+    <img src="https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png" alt="Bounded Agency — Four-Plane Two-Tier Containment Topology" width="760" />
+  </a>
+</p>
+
+* **Featured Case Study — [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software):** Documents EAST High Performance Centre across **Plane II** (StepGate 5-axis adversarial visual harness driving `app.eastsportsgroup.com/labs` from `6.86 -> 9.14 / 10`, Forward-SZZ Autopoietica at `89.2%` out-of-time precision, native macOS `PDFKit` print proofs) and **Plane IV** (PostgreSQL kernel-enforced RLS in `<1.5ms` and pessimistic row-lock Stripe billing with `0.00` balance drift across 1,657 bookings and 2,990 credit ledger mutations).
+* **Companion Signal Thesis — [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology):** Companion architectural essay from the 68-shard [Flocano Labs Sovereign Archive](https://www.flocanolabs.com/case-studies).
+---
+
 ## ⚡ Executive Overview: A Three-Layer Architectural Evolution
 
 **EAST App** began as a bespoke, mission-critical digital operating system engineered from scratch for the **EAST High Performance Center** in Hong Kong—built to replace fragmented legacy booking, billing, and spreadsheet tools with a unified mobile-first platform for athletes, parents, coaches, and facility operators.
