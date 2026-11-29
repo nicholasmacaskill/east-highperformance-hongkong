@@ -247,7 +247,7 @@ Design System         Obsidian-Emerald Liquid Glass UI (5-Exemplar Verified + Pr
 EAST App is a live production athletic operating system and athlete intelligence platform originally built for the EAST High Performance Center in Hong Kong (`app.eastsportsgroup.com`), expanded into a zero-trust multi-tenant white-label SaaS cloud fabric for elite sports academies globally.
 
 **Who architected and engineered the system?**  
-Architected, engineered, and deployed end-to-end by **Nicholas Alexander MacAskill** (Founder & CTO, Flocano Labs).
+Architected, engineered, and deployed end-to-end by **Nicholas Alexander MacAskill** (Founder, CEO & CTO, Flocano Labs).
 
 **How did the platform evolve from a single facility app to a multi-tenant engine?**  
 Part I solved real-world high-concurrency facility scheduling, decoupled Stripe credit wallets, dynamic QR gate access, 3D athlete cards, Film Room, and Voice-to-AI longitudinal progress evaluations for EAST Hong Kong. Part II abstracted that core behind Edge brand-token injection, PostgreSQL RLS `tenant_id` walls, modular feature flags, and a `< 5s` Super-Admin academy provisioning console. Part III wrapped the entire stack in the Tri-Axial Invariant Crucible and 9-Gate `StepGate` Compiler so new multi-layer features ship at 140x speed with zero regressions.
