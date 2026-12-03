@@ -33,7 +33,7 @@
   </a>
 </p>
 
-* **Featured Case Study — [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software):** Documents EAST High Performance Centre across **Plane II** (StepGate 5-axis adversarial visual harness driving `app.eastsportsgroup.com/dyvlp` from `6.86 -> 9.14 / 10`, Forward-SZZ Autopoietica at `89.2%` out-of-time precision, native macOS `PDFKit` print proofs) and **Plane IV** (PostgreSQL kernel-enforced RLS in `<1.5ms` and pessimistic row-lock Stripe billing with `0.00` balance drift across 1,657 bookings and 2,990 credit ledger mutations).
+* **Featured Case Study — [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software):** Documents EAST High Performance Centre across **Plane II** (StepGate 5-axis adversarial visual harness driving `app.eastsportsgroup.com/dyvlp` from `6.86 -> 9.14 / 10`, Forward-SZZ InvarLoop at `89.2%` out-of-time precision, native macOS `PDFKit` print proofs) and **Plane IV** (PostgreSQL kernel-enforced RLS in `<1.5ms` and pessimistic row-lock Stripe billing with `0.00` balance drift across 1,657 bookings and 2,990 credit ledger mutations).
 * **Companion Signal Thesis — [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology):** Companion architectural essay from the 68-shard [Flocano Labs Sovereign Archive](https://www.flocanolabs.com/case-studies).
 ---
 
@@ -205,10 +205,10 @@ Unites the 3-dimensional **Tri-Axial Invariant Crucible** (Security, Viewport Ph
 
 ---
 
-### [06] Closed-Loop Code Reliability Algorithm (Autopoietica)
-> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `pre_push_latency: 33ms // oos_precision: 89.2% // cegar_surgeon: 8/8_red_to_green // state_homeostasis: 2.2s // poison_pills_killed: 100% // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`autopoietica-causal-gap-verification`](https://www.flocanolabs.com/dossier/autopoietica-causal-gap-verification)
+### [06] Closed-Loop Code Reliability Algorithm (InvarLoop)
+> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `pre_push_latency: 33ms // oos_precision: 89.2% // cegar_surgeon: 8/8_red_to_green // state_homeostasis: 2.2s // poison_pills_killed: 100% // verified_repo: github.com/nicholasmacaskill/east-highperformance-hongkong` &nbsp;|&nbsp; **dossier_id:** [`invarloop-causal-gap-verification`](https://www.flocanolabs.com/dossier/invarloop-causal-gap-verification)
 
-Live cross-border deployment testbed for **Autopoietica** (`MONOGRAPH // M-12`), pairing a 33ms Forward-SZZ causal defect risk engine (**89.2% out-of-time top-quintile precision** across a 500-draw permutation null gate) and 2.2s 4-plane runtime homeostasis with an isolated-worktree AST + iterative LLM `CEGAR` code surgeon enforcing strict `RED -> GREEN` differential verification and a zero-trust diff firewall (**8/8 adversarial and poison-pill vectors passed**).
+Live cross-border deployment testbed for **InvarLoop** (`MONOGRAPH // M-12`), pairing a 33ms Forward-SZZ causal defect risk engine (**89.2% out-of-time top-quintile precision** across a 500-draw permutation null gate) and 2.2s 4-plane runtime homeostasis with an isolated-worktree AST + iterative LLM `CEGAR` code surgeon enforcing strict `RED -> GREEN` differential verification and a zero-trust diff firewall (**8/8 adversarial and poison-pill vectors passed**).
 
 ---
 
@@ -259,7 +259,7 @@ Six verified engineering dossiers published on Flocano Labs:
 3. `ehpc-activity-scheduling` — High-Concurrency Booking & Schedule Locks
 4. `ehpc-playwright-verification` — Robotic Verification & Multi-Variate E2E Testing
 5. `human-gated-agentic-invariant-protocol` — Human-Gated Agentic Invariant Protocol (HAIP-01) & The Tri-Axial Invariant Crucible
-6. `autopoietica-causal-gap-verification` — Closed-Loop Code Reliability Algorithm (Autopoietica)
+6. `invarloop-causal-gap-verification` — Closed-Loop Code Reliability Algorithm (InvarLoop)
 
 ---
 
